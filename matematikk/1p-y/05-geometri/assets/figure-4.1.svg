@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" role="img">
+  <rect width="100%" height="100%" fill="#fff"/>
+  <path d="M44 215 L82 32 L286 265 Z" fill="none" stroke="#102575" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M48.1 195.4 L67.7 199.5 L63.6 219.1" fill="none" stroke="#102575" stroke-width="2.2"/>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#182026">
+    <text x="24" y="235">A</text>
+    <text x="292" y="285">B</text>
+    <text x="68" y="23">C</text>
+    <text x="9" y="115">3 cm</text>
+    <text x="136" y="265">4 cm</text>
+  </g>
+</svg>
