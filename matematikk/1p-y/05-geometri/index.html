@@ -607,21 +607,97 @@
         <div class="section-start">
           <h2>
             <span class="section-number">4.</span>
-            <u>Théorème de Pythagore</u>
+            <u>Pytagoras' setning</u>
           </h2>
 
           <div class="definition" data-label="Egenskap">
             <p>
-              Dans un triangle rectangle, le carré de l'hypoténuse est égal à la
-              somme des carrés des deux autres côtés.
+              I en rettvinklet trekant er kvadratet av hypotenusen lik summen
+              av kvadratene av de to andre sidene.
             </p>
           </div>
         </div>
 
         <div class="example" data-label="Eksempel 4.1">
-          <!-- Reprendre exactement le contenu du document joint, partie 3, en le passant en norvégien. -->
+          <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+            <div style="flex: 1 1 250px; min-width: 0">
+              <p>
+                Vi har en trekant ABC som er rettvinklet i A, der
+                \(AC=3\text{ cm}\) og \(AB=4\text{ cm}\).
+              </p>
+              <p>
+                Vi skal finne lengden BC. Siden ABC er en rettvinklet trekant,
+                kan vi bruke Pytagoras' setning:
+                \(BC^2=BA^2+AC^2\).
+              </p>
+            </div>
+            <img
+              src="./assets/figure-4.1.svg"
+              alt="Rettvinklet trekant ABC med rett vinkel i A, AC lik 3 cm og AB lik 4 cm"
+              style="display: block; width: 180px; max-width: 100%; height: auto"
+            />
+          </div>
+
+          <p>Vi setter inn verdiene for AB og AC. Da får vi:</p>
+
+          <div class="math-display">
+            $$ \begin{aligned}
+            BC^2&=4^2+3^2\\
+            BC^2&=16+9\\
+            BC^2&=25
+            \end{aligned} $$
+          </div>
+
+          <p>
+            Vi har altså \(BC^2=25\). Vi vet at \(\sqrt{25}=5\).
+            Dermed er \(BC=5\text{ cm}\).
+          </p>
         </div>
 
+        <div class="example" data-label="Eksempel 4.2">
+          <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+            <img
+              src="./assets/figure-4.2.svg"
+              alt="Rettvinklet trekant IJK med rett vinkel i J, IJ lik 5 cm og IK lik 12 cm"
+              style="display: block; width: 220px; max-width: 100%; height: auto"
+            />
+            <div style="flex: 1 1 250px; min-width: 0">
+              <p>
+                Vi har en trekant IJK som er rettvinklet i J, der
+                \(IJ=5\text{ cm}\) og \(IK=12\text{ cm}\).
+              </p>
+              <p>
+                Vi skal finne lengden JK, men vi legger merke til at JK
+                ikke er hypotenusen. Ifølge Pytagoras' setning har vi:
+                \(IK^2=IJ^2+JK^2\).
+              </p>
+            </div>
+          </div>
+
+          <p>Vi setter inn verdiene for IJ og IK. Da får vi:</p>
+
+          <div class="math-display">
+            $$ \begin{aligned}
+            12^2&=5^2+JK^2\\
+            144&=25+JK^2
+            \end{aligned} $$
+          </div>
+
+          <p>Dette er en likning der vi skal finne \(JK^2\). Vi får altså:</p>
+
+          <div class="math-display">
+            $$ \begin{aligned}
+            144\textcolor{red}{-25}&=25+JK^2\textcolor{red}{-25}\\
+            119&=JK^2
+            \end{aligned} $$
+          </div>
+
+          <p>
+            Dette er ikke en kvadratrot vi kjenner fra før. Ved hjelp av
+            kalkulatoren får vi \(\sqrt{119}\approx10{,}9\).
+            Dermed er \(JK\approx10{,}9\text{ cm}\).
+          </p>
+        </div>
       </section>
     </main>
   </body>
