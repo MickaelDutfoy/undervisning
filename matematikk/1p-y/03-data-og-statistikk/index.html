@@ -225,20 +225,84 @@
 
         <div class="remark" data-label="Merk">
           <p>
-            Lorsque les données deviennent très éparpillées et différentes, il
-            est pertinent de les regrouper en classes avant de construire un
-            tableau de fréquence.
+            Når vi har mange ulike verdier som er spredt over et stort
+            intervall, kan det være hensiktsmessig å gruppere verdiene i
+            klasser før vi lager en frekvenstabell.
           </p>
-          <p>Une classe [a;b) contient toutes les valeurs comprises entre a et b. Le crochet indique que a est inclus, et lq parenthèse que b ne l'est pas.</p>
+          <p>
+            En klasse \([a;b)\) inneholder alle verdiene fra \(a\) til \(b\).
+            Den firkantede parentesen viser at \(a\) er med, mens den runde
+            parentesen viser at \(b\) ikke er med.
+          </p>
         </div>
 
         <div class="example" data-label="Eksempel 2.3">
-          <p>On a relevé la taille en centimètres de 40 étudiants en VG3 :</p>
-          <!-- Invente une série de 40 valeurs entières réalistes de 160 à 192cm, en forçant un peu la rareté des répétitions. Par exemple, fais apparaître 2 fois 172 et 179, 3 fois 175, mais disperse massivement du reste avec une majorité de valeurs uniques -->
+          <p>
+            Vi har målt høyden i centimeter til 40 elever på Vg3:
+          </p>
+          <div class="math-display">
+            $$ \begin{aligned}
+            &175;\ 168;\ 182;\ 172;\ 160;\ 179;\ 186;\ 173;\ 165;\ 177\\[0.4em]
+            &184;\ 170;\ 175;\ 192;\ 167;\ 180;\ 163;\ 179;\ 174;\ 188\\[0.4em]
+            &171;\ 181;\ 176;\ 169;\ 172;\ 185;\ 164;\ 178;\ 190;\ 175\\[0.4em]
+            &177;\ 166;\ 183;\ 173;\ 187;\ 162;\ 181;\ 189;\ 168;\ 184
+            \end{aligned} $$
+          </div>
+          <p>
+            Her ser vi tydelig problemet: Det er svært mange ulike verdier,
+            og mange av dem har frekvens 1. Det er lite hensiktsmessig å ha
+            en tabell med mange rader der verdiene bare forekommer én gang.
+            Derfor grupperer vi verdiene i klasser.
+          </p>
+          <div class="table-wrap">
+            <table
+              aria-label="Frekvenstabell for høyde gruppert i klasser"
+              style="width: auto"
+            >
+              <thead>
+                <tr>
+                  <th scope="col" style="font-weight: 700">Høyde (cm)</th>
+                  <th scope="col" style="font-weight: 700">Frekvens</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>\([160;165)\)</td>
+                  <td>4</td>
+                </tr>
+                <tr>
+                  <td>\([165;170)\)</td>
+                  <td>6</td>
+                </tr>
+                <tr>
+                  <td>\([170;175)\)</td>
+                  <td>7</td>
+                </tr>
+                <tr>
+                  <td>\([175;180)\)</td>
+                  <td>9</td>
+                </tr>
+                <tr>
+                  <td>\([180;185)\)</td>
+                  <td>7</td>
+                </tr>
+                <tr>
+                  <td>\([185;190)\)</td>
+                  <td>5</td>
+                </tr>
+                <tr>
+                  <td>\([190;195)\)</td>
+                  <td>2</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Legg merke til at hver klasse er lukket til venstre og åpen
+            til høyre. Slik unngår vi å telle verdier som 165 to ganger,
+            og vi vet nøyaktig hvilken rad de hører hjemme i.
+          </p>
         </div>
-        <p>On voit bien le problème, il y a énormément de valeurs différentes, beaucoup avec une frekvens 1. Une table avec beaucoup de lignes pour une seule occurrence de la valeur n'a aucun intérêt, on regroupe donc en classes.</p>
-        <!-- Ecris la table avec des classes de [160;165) jusqu'à [190;195) -->
-         <p>Notez que chaque classe est fermée à gauche et ouverte à droite, afin de ne pas compter deux fois les valeurs comme 165 et de savoir clairement dans quelle ligne les placer.</p>
       </section>
     </main>
   </body>
