@@ -136,44 +136,90 @@
 
           <div class="definition" data-label="Definisjon">
             <p>
-              Dans une série de valeurs, on appelle frekvens le nombre de fois
-              que la méme valeur apparaît.
+              I et datasett er frekvensen til en verdi antall ganger denne
+              verdien forekommer.
             </p>
           </div>
         </div>
 
         <div class="example" data-label="Eksempel 2.1">
           <p>
-            Vi registrerer resultatene til en klasse på en prøve på 20 poeng. Vi
-            får disse karakterene:
+            Vi registrerer resultatene til en klasse på en prøve med
+            maksimalt 20 poeng. Elevene fikk følgende poengsummer:
           </p>
           <div class="math-display">
             $$ \begin{aligned} &12;\ 9;\ 17;\ 14;\ 3;\ 7;\ 12;\ 18;\ 15;\ 11;\
             8;\ 7;\ 14;\\[0.4em] &11;\ 4;\ 7;\ 15;\ 19;\ 2;\ 5;\ 13;\ 18;\ 10
             \end{aligned} $$
           </div>
-          <p>La frekvens de 7 est 3. La frekvens de 19 est 1.</p>
+          <p>Frekvensen til 7 er 3. Frekvensen til 19 er 1.</p>
         </div>
 
         <div class="remark" data-label="Merk">
           <p>
-            Il est d'usage de présenter les données sous forme de tableau,
-            surtout si on commence à avoir beaucoup de valeurs.
+            Det er vanlig å presentere data i en tabell, særlig når vi har
+            mange verdier.
           </p>
         </div>
 
-        <div class="example" data-label="Eksempel 2.3">
+        <div class="example" data-label="Eksempel 2.2">
           <p>
-            On a demandé à un groupe de 40 étudiants le nombre d'animaux
-            domestiques qu'ils avaient chex eux, voici les valeurs relevées :
+            Vi spurte en gruppe på 40 studenter hvor mange kjæledyr de hadde
+            hjemme. Vi fikk følgende verdier:
           </p>
-          <!-- Invente ici un patch de 40 valeurs comprises entre 0 et 6 avec concentration sur 1-2-3 -->
+          <div class="math-display">
+            $$ \begin{aligned}
+            &2;\ 1;\ 3;\ 0;\ 2;\ 1;\ 4;\ 2;\ 3;\ 1\\[0.4em]
+            &1;\ 2;\ 5;\ 3;\ 2;\ 0;\ 1;\ 3;\ 2;\ 2\\[0.4em]
+            &3;\ 1;\ 2;\ 4;\ 1;\ 0;\ 3;\ 2;\ 6;\ 1\\[0.4em]
+            &2;\ 3;\ 1;\ 2;\ 4;\ 0;\ 3;\ 1;\ 2;\ 5
+            \end{aligned} $$
+          </div>
           <p>
-            On se rend compte que cette présentation est très laborieuse à lire.
-            C'est pourquoi on préfère largement présenter les valeurs sous forme
-            de tableau, chaque valeur décrite avec son effectif.
+            Vi ser at det er tungvint å lese dataene når de presenteres på
+            denne måten. Derfor foretrekker vi å presentere verdiene i en
+            tabell der hver verdi er oppgitt sammen med sin frekvens.
           </p>
-          <!-- Regroupe ici les données en table de deux colonnes, nombre d'animaux et fréquence, en t'inspirant du style des autres tables du repo (styles inline, titre en gras) -->
+          <div class="table-wrap">
+            <table aria-label="Frekvenstabell for antall kjæledyr" style="width: auto">
+              <thead>
+                <tr>
+                  <th scope="col" style="font-weight: 700">Antall kjæledyr</th>
+                  <th scope="col" style="font-weight: 700">Frekvens</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>0</td>
+                  <td>4</td>
+                </tr>
+                <tr>
+                  <td>1</td>
+                  <td>10</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>12</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>8</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>3</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>2</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td>1</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>
     </main>
