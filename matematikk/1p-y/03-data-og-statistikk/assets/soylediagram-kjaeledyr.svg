@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676.8 410.4" width="676.8pt" height="410.4pt" role="img" aria-labelledby="title desc">
+  <title id="title">Antall kjæledyr blant 40 studenter</title>
+  <desc id="desc">Frekvensene for 0 til 6 kjæledyr er 4, 10, 12, 8, 3, 2, 1.</desc>
+  <rect width="676.8" height="410.4" fill="#ffffff"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#26323c">
+    <text x="338.4" y="32" text-anchor="middle" font-size="21" font-weight="700" fill="#172a3a">Antall kjæledyr blant 40 studenter</text>
+    <path d="M75 344H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 344H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="348" text-anchor="end">0</text>
+    <path d="M75 321.692H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 321.692H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="325.692" text-anchor="end">1</text>
+    <path d="M75 299.385H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 299.385H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="303.385" text-anchor="end">2</text>
+    <path d="M75 277.077H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 277.077H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="281.077" text-anchor="end">3</text>
+    <path d="M75 254.769H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 254.769H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="258.769" text-anchor="end">4</text>
+    <path d="M75 232.462H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 232.462H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="236.462" text-anchor="end">5</text>
+    <path d="M75 210.154H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 210.154H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="214.154" text-anchor="end">6</text>
+    <path d="M75 187.846H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 187.846H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="191.846" text-anchor="end">7</text>
+    <path d="M75 165.538H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 165.538H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="169.538" text-anchor="end">8</text>
+    <path d="M75 143.231H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 143.231H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="147.231" text-anchor="end">9</text>
+    <path d="M75 120.923H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 120.923H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="124.923" text-anchor="end">10</text>
+    <path d="M75 98.615H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 98.615H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="102.615" text-anchor="end">11</text>
+    <path d="M75 76.308H656" stroke="#d2d6db" stroke-width="0.7"/>
+    <path d="M71 76.308H75" stroke="#26323c" stroke-width="0.8"/>
+    <text x="64" y="80.308" text-anchor="end">12</text>
+    <rect x="90.5" y="254.769" width="52" height="89.231" fill="#32658a"/>
+    <path d="M116.5 344v4" stroke="#26323c" stroke-width="0.8"/>
+    <text x="116.5" y="364" text-anchor="middle">0</text>
+    <rect x="173.5" y="120.923" width="52" height="223.077" fill="#32658a"/>
+    <path d="M199.5 344v4" stroke="#26323c" stroke-width="0.8"/>
+    <text x="199.5" y="364" text-anchor="middle">1</text>
+    <rect x="256.5" y="76.308" width="52" height="267.692" fill="#32658a"/>
+    <path d="M282.5 344v4" stroke="#26323c" stroke-width="0.8"/>
+    <text x="282.5" y="364" text-anchor="middle">2</text>
+    <rect x="339.5" y="165.538" width="52" height="178.462" fill="#32658a"/>
+    <path d="M365.5 344v4" stroke="#26323c" stroke-width="0.8"/>
+    <text x="365.5" y="364" text-anchor="middle">3</text>
+    <rect x="422.5" y="277.077" width="52" height="66.923" fill="#32658a"/>
+    <path d="M448.5 344v4" stroke="#26323c" stroke-width="0.8"/>
+    <text x="448.5" y="364" text-anchor="middle">4</text>
+    <rect x="505.5" y="299.385" width="52" height="44.615" fill="#32658a"/>
+    <path d="M531.5 344v4" stroke="#26323c" stroke-width="0.8"/>
+    <text x="531.5" y="364" text-anchor="middle">5</text>
+    <rect x="588.5" y="321.692" width="52" height="22.308" fill="#32658a"/>
+    <path d="M614.5 344v4" stroke="#26323c" stroke-width="0.8"/>
+    <text x="614.5" y="364" text-anchor="middle">6</text>
+    <path d="M75 54V344H656" fill="none" stroke="#26323c" stroke-width="1"/>
+    <text x="365.5" y="391" text-anchor="middle" font-size="14">Antall kjæledyr</text>
+    <text x="25" y="199" transform="rotate(-90 25 199)" text-anchor="middle" font-size="14">Frekvens</text>
+  </g>
+</svg>
