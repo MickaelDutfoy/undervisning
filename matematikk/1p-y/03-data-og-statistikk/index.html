@@ -229,12 +229,16 @@
             est pertinent de les regrouper en classes avant de construire un
             tableau de fréquence.
           </p>
+          <p>Une classe [a;b) contient toutes les valeurs comprises entre a et b. Le crochet indique que a est inclus, et lq parenthèse que b ne l'est pas.</p>
         </div>
 
         <div class="example" data-label="Eksempel 2.3">
           <p>On a relevé la taille en centimètres de 40 étudiants en VG3 :</p>
-          <!-- Invente une série de 40 valeurs réalistes de 160 à 192cm, en forçant un peu la rareté des répétitions -->
+          <!-- Invente une série de 40 valeurs entières réalistes de 160 à 192cm, en forçant un peu la rareté des répétitions. Par exemple, fais apparaître 2 fois 172 et 179, 3 fois 175, mais disperse massivement du reste avec une majorité de valeurs uniques -->
         </div>
+        <p>On voit bien le problème, il y a énormément de valeurs différentes, beaucoup avec une frekvens 1. Une table avec beaucoup de lignes pour une seule occurrence de la valeur n'a aucun intérêt, on regroupe donc en classes.</p>
+        <!-- Ecris la table avec des classes de [160;165) jusqu'à [190;195) -->
+         <p>Notez que chaque classe est fermée à gauche et ouverte à droite, afin de ne pas compter deux fois les valeurs comme 165 et de savoir clairement dans quelle ligne les placer.</p>
       </section>
     </main>
   </body>
