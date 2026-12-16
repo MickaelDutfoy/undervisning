@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" role="img" aria-labelledby="title desc">
   <title id="title">Rettvinklet trekant</title>
   <desc id="desc">Katetene er merket a og b, og hypotenusen er merket c.</desc>
-  <rect width="100%" height="100%" fill="#fff"/>
   <path d="M52 242 V62 L292 242 Z" fill="none" stroke="#102575" stroke-width="3.2" stroke-linejoin="round"/>
   <path d="M52 222 H72 V242" fill="none" stroke="#102575" stroke-width="2.2"/>
   <g font-family="Arial, sans-serif" font-size="20" fill="#182026">
