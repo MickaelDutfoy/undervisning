@@ -257,76 +257,82 @@
 
           <div class="definition" data-label="Definisjon">
             <p>
-              On appelle skjæringspunkt un point d'intersection entre la
-              représentation graphique d'une fonction et les axes x et y du
-              repère.
+              Vi kaller et punkt der grafen til en funksjon skjærer
+              \(x\)-aksen eller \(y\)-aksen, et skjæringspunkt med aksen.
             </p>
             <p>
-              Une fonction linéaire f telle que f(x)=ax+b a toujours deux
-              skjæringspunkter.
+              Grafen til en lineær funksjon \(f(x)=ax+b\) med \(a\neq 0\)
+              har et skjæringspunkt med hver av aksene. Hvis \(b=0\), er
+              dette ett og samme punkt.
             </p>
           </div>
         </div>
 
         <div class="remark" data-label="Merk">
           <p>
-            Graphiquement, on peut trouver ces points en lisant les coordonnées
-            des points ou la représentation de la fonction traverse les axes, à
-            condition que les coordonnées soient assez précises pour être lues.
+            Grafisk kan vi finne disse punktene ved å lese av koordinatene
+            til punktene der grafen skjærer aksene, forutsatt at vi kan lese
+            av koordinatene nøyaktig nok.
           </p>
         </div>
 
         <div class="example" data-label="Eksempel 4.1">
-          <p>Vi har grafen til funksjonen \(g(x)=2x +6\).</p>
+          <p>Vi har grafen til funksjonen \(g(x)=2x+6\).</p>
 
           <img
             src="./assets/figure-3.png"
-            alt="Koordinatsystem med grafen til funksjonen f(x) = 2x+6"
+            alt="Koordinatsystem med grafen til funksjonen g(x) = 2x+6"
+            style="display: block; width: 75%; height: auto; margin: 0 auto"
           />
 
           <p>
-            Ici, les skjæringspunkter sont très lisibles : un en (0;6) avec
-            l'axe y, et un autre en (-3;0) avec l'axe x, appelé nullpunkt.
+            Her er skjæringspunktene lette å lese av: Punktet \((0;\,6)\)
+            ligger på \(y\)-aksen, og punktet \((-3;\,0)\) ligger på
+            \(x\)-aksen. Sistnevnte er grafens nullpunkt.
           </p>
         </div>
 
         <div class="method" data-label="Metode">
           <p>
-            Soit une fonction f telle que f(x)=ax+b dont on cherche les deux
-            skjæringspunkter sans représentation graphique.
+            Vi har en funksjon \(f(x)=ax+b\) med \(a\neq 0\), og skal finne
+            skjæringspunktene med aksene uten å tegne grafen.
           </p>
           <ul>
             <li>
-              L'un est donné par l'ordonnée à l'origine b. Nous savons déjà que
-              le tracé de la fonction passe par (0;b). C'est le point
-              d'intersection avec l'axe y.
+              Det ene er gitt av konstantleddet \(b\). Vi vet allerede at
+              grafen går gjennom punktet \((0;\,b)\). Dette er
+              skjæringspunktet med \(y\)-aksen.
             </li>
             <li>
-              L'autre est communément appelé nullpunkt, c'est-à-dire point ou la
-              fonction s'annule, donc ou f(x)=0. Par le calcul, on peut le faire
-              en résolvant l'équation ax+b=0, qui donne ax=-b et donc x=-b/a. Le
-              point (-b/a;0) est donc le point d'intersection avec l'axe x.
+              Det andre er grafens nullpunkt, altså punktet der
+              funksjonsverdien er null, det vil si der \(f(x)=0\).
+              Vi kan finne det ved å løse likningen \(ax+b=0\).
+              Da får vi \(ax=-b\), og dermed \(x=-\dfrac{b}{a}\).
+              Punktet \(\left(-\dfrac{b}{a};\,0\right)\) er altså
+              skjæringspunktet med \(x\)-aksen.
             </li>
           </ul>
         </div>
 
         <div class="example" data-label="Eksempel 4.2">
-          <p>Soit f telle que f(x)=5x-12.</p>
+          <p>Vi har funksjonen \(f(x)=5x-12\).</p>
           <ul>
             <li>
-              L'ordonnée à l'origine est -12, donc le skjæringspunkt avec l'axe
-              y est (0;-12).
+              Konstantleddet er \(-12\), så skjæringspunktet med
+              \(y\)-aksen er \((0;\,-12)\).
             </li>
             <li>
-              Pour le nullpunkt, il faut résoudre f(x)=0, soit 5x-12=0, d'ou
-              5x=12 et x=12/5=2,4. Le skjæringspunkt avec l'axe x, ou nullpunkt,
-              est donc (2,4;0).
+              For å finne nullpunktet må vi løse likningen \(f(x)=0\),
+              altså \(5x-12=0\). Da får vi \(5x=12\), og dermed
+              \(x=\dfrac{12}{5}=2{,}4\). Skjæringspunktet med
+              \(x\)-aksen, altså grafens nullpunkt, er derfor
+              \((2{,}4;\,0)\).
             </li>
           </ul>
           <p>
-            Notez que sur un repère "classique", 2,4 sur l'axe x peut être
-            difficile à lire. Ici le calcul nous permet de trouver les
-            coordonnées avec précision.
+            Legg merke til at det kan være vanskelig å lese av \(2{,}4\)
+            på \(x\)-aksen i et vanlig koordinatsystem. Her gjør beregningen
+            det mulig å finne koordinatene nøyaktig.
           </p>
         </div>
       </section>
